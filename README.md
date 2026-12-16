@@ -25,9 +25,8 @@
 
 ### 처음 한 번
 
-- 강의자료를 최신으로 받는다: `cd ~/Capstone-Design && git pull`
+- 필요한 것: ROS 2 Humble, `~/vrx_ws` (VRX), 강의자료 저장소 `~/Capstone-Design`. 가제보 월드와 배는 강의자료의 `60-텀프로젝트/TP_haeyang` 을 그대로 쓴다.
 - 이 저장소를 받는다: `cd ~ && git clone <이 저장소 주소>` (아래 `<저장소 폴더>` 는 clone 으로 생긴 폴더 이름)
-- 필요한 것: ROS 2 Humble, `~/vrx_ws` (VRX), 강의자료 저장소 `~/Capstone-Design`
 
 ### 매번
 
